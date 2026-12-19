@@ -9,3 +9,14 @@ p {
 ul {
     color: mediumslateblue;
 }
+
+.test {
+    background-color: magenta;
+    height: 345px;
+    width: 456px;
+    color: palegreen;
+}
+
+body {
+    margin: 56px;
+}
